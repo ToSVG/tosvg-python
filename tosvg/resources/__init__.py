@@ -1,0 +1,1 @@
+"""ToSVG resource sub-packages."""
