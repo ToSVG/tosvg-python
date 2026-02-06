@@ -40,3 +40,4 @@ htmlcov/
 # mypy / type checkers
 .mypy_cache/
 .pytype/
+docs/*
